@@ -1,0 +1,84 @@
+{
+    "versions": [
+        {
+            "time": "2026-12-17T10:49:05.494Z",
+            "id": "b84c2df8-5e7a-4e1f-9222-33a1061e88ef",
+            "data": {
+                "queTrai": "Thôn Vằng Mần - X. Quý Hòa - T. Lạng Sơn",
+                "queGai": "Thôn Bản Mục - X. Thái Bình -T. Lạng Sơn",
+                "anhKet": "",
+                "loiChucMau": false,
+                "amVuQuy": "ngày 26 tháng 11 năm Bính Ngọ",
+                "amThanhHon": "ngày 27 tháng 11 năm Bính Ngọ",
+                "amTiec": "",
+                "chuRe": "Minh Tiến",
+                "coDau": "Thùy Linh",
+                "nhaTrai": [
+                    "",
+                    "Bà Triệu Thị Hoa"
+                ],
+                "nhaGai": [
+                    "Bùi Văn Hiền",
+                    "Trần Thị Dậu"
+                ],
+                "ngayVuQuy": "2027-01-03",
+                "gioVuQuy": "11:00",
+                "noiVuQuy": "Tư gia nhà gái",
+                "diaChiVuQuy": "Thôn Bản Mục - X. Thái Bình -T. Lạng Sơn",
+                "ngayThanhHon": "2027-01-04",
+                "mapVuQuy": "https://maps.app.goo.gl/s3ThrrfHmskWkvRn9",
+                "mapThanhHon": "https://maps.app.goo.gl/zCnRhL64rp4jDHUC9",
+                "mapTiec": "https://maps.app.goo.gl/zCnRhL64rp4jDHUC9",
+                "ngay": "2027-01-04",
+                "gioLe": "10:00",
+                "gioTiec": "10:00",
+                "noiLe": "Tư gia nhà trai",
+                "diaChiLe": "Thôn Vằng Mần - X. Quý Hòa - T. Lạng Sơn",
+                "noiTiec": "Tiệc thân mật",
+                "diaChiTiec": "Thôn Vằng Mần - X. Quý Hòa - T. Lạng Sơn",
+                "anhBia": "6a90e817-faa6-4fd5-9cdd-a1442fe9c1e4.jpg",
+                "album": [
+                    "d51de9c8-1cab-4ad2-8214-c404e941c5b7.jpg",
+                    "27ca0a62-0b3a-4cbc-b0e2-d945d9c823de.jpg",
+                    "264c283a-3b55-40a3-81a4-17f98a741c22.jpg",
+                    "c4cd4de8-3115-459e-a54f-402c9c8516e4.jpg"
+                ],
+                "nhac": "cbc9a4bd-031a-435d-9f7f-693a951cb416.mp3",
+                "camOn": "Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!",
+                "mau": "#511419",
+                "mauChu": "#ece4d8",
+                "font": "Viaoda",
+                "tocDo": 40,
+                "hieuUng": true,
+                "tuCuon": true,
+                "loiMoi": "đến dự buổi tiệc chung vui cùng gia đình",
+                "daiDien": "Bạn & người thương",
+                "tieuDe": "SAVE THE DATE",
+                "mauNen": "#78151a",
+                "hoa": true,
+                "nhacBat": true,
+                "dress": [
+                    "#000000",
+                    "#990f0f",
+                    "#511419"
+                ],
+                "thuTu": [
+                    "lichle",
+                    "album",
+                    "tiec",
+                    "venue",
+                    "thanks",
+                    "rsvp"
+                ],
+                "an": [
+                    "venue"
+                ],
+                "coChu": 100,
+                "qrDaiDien": "9c5836f5-d137-40ab-b34e-228a0265ff2d.jpg",
+                "nguoiNhan": "Minh Tiến"
+            }
+        }
+    ],
+    "notes": [],
+    "guests": []
+}

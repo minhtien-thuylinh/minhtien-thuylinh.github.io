@@ -1,0 +1,8 @@
+THIỆP CƯỚI MINH TIẾN & THÙY LINH
+
+Giải nén toàn bộ thư mục. Máy cần Node.js 22 trở lên và Internet để tải phông chữ, hình nền.
+Windows mở Mo-quan-tri.cmd. Hoặc mở terminal trong thư mục đã giải nén và chạy node server.cjs (mặc định cổng 4180).
+Khi dùng file .cmd, mở quản trị tại http://127.0.0.1:4196/admin và thiệp tại http://127.0.0.1:4196/
+Không mở riêng HTML bằng cách nhấp đúp. Cả hai trang cần máy chủ đi kèm.
+Bản này lưu cục bộ. Chép link khách trỏ đến thiệp online hiện có. Lưu trên máy không tự cập nhật thiệp online.
+Chỉ chuyển cho người tin cậy. Có ảnh cưới, địa chỉ và mã QR. Không đưa thư mục quản trị hoặc du-lieu lên hosting công khai.
